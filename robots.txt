@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://valiant-vandalia.github.io/anne-bailey/sitemap.xml
